@@ -24,15 +24,15 @@
 A **CrankosEnterprise** reúne nossos aplicativos desktop, mobile e self-hosted focados em produtividade, automação e organização no dia a dia.
 
 ### Projetos
-<!-- Quando tornar um repositório público, troque a badge de "privado" por:
-  ![Commits](https://img.shields.io/github/commit-activity/t/CrankosEnterprise/NOME-DO-REPO?style=flat-square&label=commits&color=00A8E8)
+<!-- Quando tornar o CrankoFinance público, troque a badge de "privado" por:
+  ![Commits](https://img.shields.io/github/commit-activity/t/CrankosEnterprise/cranko-finance?style=flat-square&label=commits&color=00A8E8) ![Último commit](https://img.shields.io/github/last-commit/CrankosEnterprise/cranko-finance?style=flat-square&label=atualizado&color=10B981)
 -->
 | Projeto | Descrição | Stack | Commits / Status |
 | :--- | :--- | :--- | :---: |
 | **[CrankoHub](https://github.com/CrankosEnterprise/cranko-hub)** | Painel pessoal para dieta, carro, assinaturas, entretenimento e tarefas (Windows, Linux e Android). | `C#` `Blazor` `MAUI` | ![Commits](https://img.shields.io/github/commit-activity/t/CrankosEnterprise/cranko-hub?style=flat-square&label=commits&color=00A8E8) ![Último commit](https://img.shields.io/github/last-commit/CrankosEnterprise/cranko-hub?style=flat-square&label=atualizado&color=10B981) |
+| **[CrankoDeck](https://github.com/CrankosEnterprise/cranko-deck)** | Transforma celulares Android em um Stream Deck para Windows via USB ou Wi-Fi. | `JavaScript` `Electron` `C++` | ![Commits](https://img.shields.io/github/commit-activity/t/CrankosEnterprise/cranko-deck?style=flat-square&label=commits&color=00A8E8) ![Último commit](https://img.shields.io/github/last-commit/CrankosEnterprise/cranko-deck?style=flat-square&label=atualizado&color=10B981) |
+| **[CrankoShot](https://github.com/CrankosEnterprise/cranko-shot)** | Captura de tela para Windows com anotações vetoriais, OCR offline e análise visual com IA. | `C#` `.NET` `WPF` | ![Commits](https://img.shields.io/github/commit-activity/t/CrankosEnterprise/cranko-shot?style=flat-square&label=commits&color=00A8E8) ![Último commit](https://img.shields.io/github/last-commit/CrankosEnterprise/cranko-shot?style=flat-square&label=atualizado&color=10B981) |
 | **[CrankoFinance](https://github.com/CrankosEnterprise/cranko-finance)** | Plataforma self-hosted de gestão financeira pessoal com cartões, despesas fixas, reservas e dashboard. | `C#` `TypeScript` `React` | ![Privado](https://img.shields.io/badge/status-privado-64748B?style=flat-square) |
-| **[CrankoDeck](https://github.com/CrankosEnterprise/cranko-deck)** | Transforma celulares Android em um Stream Deck para Windows via USB ou Wi-Fi. | `JavaScript` `Electron` `C++` | ![Privado](https://img.shields.io/badge/status-privado-64748B?style=flat-square) |
-| **[CrankoShot](https://github.com/CrankosEnterprise/cranko-shot)** | Captura de tela para Windows com anotações vetoriais, OCR offline e análise visual com IA. | `C#` `.NET` `WPF` | ![Privado](https://img.shields.io/badge/status-privado-64748B?style=flat-square) |
 
 ### Linguagens & Tecnologias Principais
 <p align="center">
