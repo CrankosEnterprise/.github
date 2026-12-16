@@ -11,9 +11,11 @@
     <img src="https://img.shields.io/badge/GitHub-CrankosEnterprise-0A66C2?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://github.com/orgs/CrankosEnterprise/repositories">
-    <img src="https://img.shields.io/badge/Projetos_Ativos-4-00A8E8?style=for-the-badge&logo=git&logoColor=white" alt="Projetos Ativos" />
+    <img src="https://img.shields.io/badge/Projetos-Reposit%C3%B3rios-00A8E8?style=for-the-badge&logo=git&logoColor=white" alt="Repositórios" />
   </a>
-  <img src="https://img.shields.io/badge/Commits-327-10B981?style=for-the-badge&logo=githubactions&logoColor=white" alt="327 Commits" />
+  <a href="https://github.com/CrankosEnterprise">
+    <img src="https://img.shields.io/github/stars/CrankosEnterprise?style=for-the-badge&logo=github&color=10B981&label=Stars" alt="Stars" />
+  </a>
 </p>
 
 ---
@@ -22,12 +24,15 @@
 A **CrankosEnterprise** reúne nossos aplicativos desktop, mobile e self-hosted focados em produtividade, automação e organização no dia a dia.
 
 ### Projetos
-| Projeto | Descrição | Stack | Commits |
+<!-- Quando tornar um repositório público, troque a badge de "privado" por:
+  ![Commits](https://img.shields.io/github/commit-activity/t/CrankosEnterprise/NOME-DO-REPO?style=flat-square&label=commits&color=00A8E8)
+-->
+| Projeto | Descrição | Stack | Commits / Status |
 | :--- | :--- | :--- | :---: |
-| **[CrankoHub](https://github.com/CrankosEnterprise/cranko-hub)** | Painel pessoal para dieta, carro, assinaturas, entretenimento e tarefas (Windows, Linux e Android). | `C#` `Blazor` `MAUI` | `126` |
-| **[CrankoFinance](https://github.com/CrankosEnterprise/cranko-finance)** | Plataforma self-hosted de gestão financeira pessoal com cartões, despesas fixas, reservas e dashboard. | `C#` `TypeScript` `React` | `142` |
-| **[CrankoDeck](https://github.com/CrankosEnterprise/cranko-deck)** | Transforma celulares Android em um Stream Deck para Windows via USB ou Wi-Fi. | `JavaScript` `Electron` `C++` | `48` |
-| **[CrankoShot](https://github.com/CrankosEnterprise/cranko-shot)** | Captura de tela para Windows com anotações vetoriais, OCR offline e análise visual com IA. | `C#` `.NET` `WPF` | `11` |
+| **[CrankoHub](https://github.com/CrankosEnterprise/cranko-hub)** | Painel pessoal para dieta, carro, assinaturas, entretenimento e tarefas (Windows, Linux e Android). | `C#` `Blazor` `MAUI` | ![Commits](https://img.shields.io/github/commit-activity/t/CrankosEnterprise/cranko-hub?style=flat-square&label=commits&color=00A8E8) ![Último commit](https://img.shields.io/github/last-commit/CrankosEnterprise/cranko-hub?style=flat-square&label=atualizado&color=10B981) |
+| **[CrankoFinance](https://github.com/CrankosEnterprise/cranko-finance)** | Plataforma self-hosted de gestão financeira pessoal com cartões, despesas fixas, reservas e dashboard. | `C#` `TypeScript` `React` | ![Privado](https://img.shields.io/badge/status-privado-64748B?style=flat-square) |
+| **[CrankoDeck](https://github.com/CrankosEnterprise/cranko-deck)** | Transforma celulares Android em um Stream Deck para Windows via USB ou Wi-Fi. | `JavaScript` `Electron` `C++` | ![Privado](https://img.shields.io/badge/status-privado-64748B?style=flat-square) |
+| **[CrankoShot](https://github.com/CrankosEnterprise/cranko-shot)** | Captura de tela para Windows com anotações vetoriais, OCR offline e análise visual com IA. | `C#` `.NET` `WPF` | ![Privado](https://img.shields.io/badge/status-privado-64748B?style=flat-square) |
 
 ### Linguagens & Tecnologias Principais
 <p align="center">
@@ -42,8 +47,15 @@ A **CrankosEnterprise** reúne nossos aplicativos desktop, mobile e self-hosted 
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
 </p>
 
+### GitHub Stats
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CrankosEnterprise&theme=github_dark" alt="CrankosEnterprise Stats" height="170" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=CrankosEnterprise&theme=github_dark" alt="Top Languages by Commit" height="170" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=CrankosEnterprise&theme=github_dark" alt="Top Languages by Repo" height="170" />
+</p>
+
 ---
 
 <p align="center">
-  <sub>CrankosEnterprise · 327 commits nos projetos ativos</sub>
+  <sub>CrankosEnterprise</sub>
 </p>
